@@ -1,0 +1,4 @@
+Ketik Di Terminal (CTRL + ~)
+"pip install pygame"
+
+dan tunngu samapi terinstal semua
